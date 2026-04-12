@@ -7,7 +7,7 @@
             Console.Title = "Cybersecurity Awareness Bot";
 
             VoiceLogo intro = new VoiceLogo(); //outside of main method, creates instance of VoiceLogo class to run the introduction sequence and get the user's name.
-            string userName = intro.RunIntro(); // gets name
+            string userName = intro.RunIntro(); // gets name from intro sequence
 
             Chatbot bot = new Chatbot();
             bot.StartChat(userName);
